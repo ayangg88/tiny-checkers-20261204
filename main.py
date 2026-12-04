@@ -1,6 +1,6 @@
 import urllib.request as u,json,os,sys
 U=os.environ["MAKEFUN_ENV_URL"]
-N=24000;M=100000
+N=26000;M=100000
 S=[];J=[];A=[]
 for q in range(32):
  r=q>>2;f=(q&3)*2+(r&1);a=0
